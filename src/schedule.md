@@ -18,7 +18,7 @@ Each day consists of a morning session from 10am to 12:30 and an afternoon sessi
   - ARC collaboration hour and social hour
 
 ## Wednesday
-- Good-first-issue open source hackathon
+- [Good-first-issue open source hackathon](open-source.md)
 
 ## Thursday
 - Morning Session
